@@ -23,17 +23,6 @@ Parlo la lingua dei dati e del codice sicuro. Connettiamoci!
 
 ![PYTHON](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![MYSQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=sqlite&logoColor=white) ![STREAMLIT](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white) ![PANDAS](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![PLAYWRIGHT](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=Playwright&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JAVASCRIPT](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![GIT](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white) ![GITHUB](https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=white)
 
----
-
-### 📊 Progetti in Evidenza:
-* 🚨 **[CyberBreachScanner](https://github.com/Ilaria-88/CyberBreachScanner)** - Dashboard di threat intelligence per l'analisi dei vettori d'attacco e risk scoring sui domini aziendali.
-* 🔍 **[EmailScanner](https://github.com/Ilaria-88/EmailScanner)** - Applicazione web euristica per l'intercettazione e l'analisi di pattern di phishing nel testo.
-* 🎯 *TargetGrab* - Motore di automazione intelligente e scraping avanzato per lead generation B2B.
-
----
-
-### 🏆 GitHub Trophies
-🏆 [![github profile trophy](https://github-profile-trophy.vercel.app/?username=Ilaria-88&theme=radical&column=4)](https://github.com/ryo-ma/github-profile-trophy)
 
 ---
 
